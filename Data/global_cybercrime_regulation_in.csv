@@ -1,0 +1,389 @@
+country_code,country_name,year,cybercrime_regulation_score,region,income_level
+AFG,Afghanistan,2020,0,Asia,Low Income
+AFG,Afghanistan,2024,0.104714286,Asia,Low Income
+ALB,Albania,2020,0.932750539,Europe,Upper Middle Income
+ALB,Albania,2024,1,Europe,Upper Middle Income
+DZA,Algeria,2020,0.621538254,Africa,Upper Middle Income
+DZA,Algeria,2024,0.922571429,Africa,Upper Middle Income
+AND,Andorra,2020,0.348978987,Other,Not Classified
+AND,Andorra,2024,0.815142857,Other,Not Classified
+AGO,Angola,2020,0.347746498,Africa,Lower Middle Income
+AGO,Angola,2024,0.702,Africa,Lower Middle Income
+ATG,Antigua and Barbuda,2020,0.348978987,Other,Not Classified
+ATG,Antigua and Barbuda,2024,0.367428571,Other,Not Classified
+ARG,Argentina,2020,0.439789871,South America,Upper Middle Income
+ARG,Argentina,2024,0.794,South America,Upper Middle Income
+ARM,Armenia,2020,0.52336611,Asia,Upper Middle Income
+ARM,Armenia,2024,0.737428571,Asia,Upper Middle Income
+AUS,Australia,2020,1,Oceania,High Income
+AUS,Australia,2024,1,Oceania,High Income
+AUT,Austria,2020,1,Europe,High Income
+AUT,Austria,2024,0.851,Europe,High Income
+AZE,Azerbaijan,2020,1,Asia,Upper Middle Income
+AZE,Azerbaijan,2024,1,Asia,Upper Middle Income
+BHS,"Bahamas, The",2020,0.504477371,North America,High Income
+BHS,"Bahamas, The",2024,0.474857143,North America,High Income
+BHR,Bahrain,2020,1,Middle East,High Income
+BHR,Bahrain,2024,1,Middle East,High Income
+BGD,Bangladesh,2020,0.524692888,Asia,Lower Middle Income
+BGD,Bangladesh,2024,0.758714286,Asia,Lower Middle Income
+BRB,Barbados,2020,0.554288793,North America,High Income
+BRB,Barbados,2024,0.657714286,North America,High Income
+BLR,Belarus,2020,0.727440733,Europe,Upper Middle Income
+BLR,Belarus,2024,0.868857143,Europe,Upper Middle Income
+BEL,Belgium,2020,1,Europe,High Income
+BEL,Belgium,2024,1,Europe,High Income
+BLZ,Belize,2020,0.078981681,North America,Upper Middle Income
+BLZ,Belize,2024,0.583428571,North America,Upper Middle Income
+BEN,Benin,2020,0.761068157,Africa,Lower Middle Income
+BEN,Benin,2024,1,Africa,Lower Middle Income
+BTN,Bhutan,2020,0.348978987,Asia,Lower Middle Income
+BTN,Bhutan,2024,0.450285714,Asia,Lower Middle Income
+BOL,Bolivia,2020,0.284291487,South America,Lower Middle Income
+BOL,Bolivia,2024,0.478142857,South America,Lower Middle Income
+BIH,Bosnia and Herzegovina,2020,0.348978987,Europe,Upper Middle Income
+BIH,Bosnia and Herzegovina,2024,0.552285714,Europe,Upper Middle Income
+BWA,Botswana,2020,0.777036638,Africa,Upper Middle Income
+BWA,Botswana,2024,0.954571429,Africa,Upper Middle Income
+BRA,Brazil,2020,1,South America,Upper Middle Income
+BRA,Brazil,2024,1,South America,Upper Middle Income
+BRN,Brunei Darussalam,2020,0.633496767,Asia,High Income
+BRN,Brunei Darussalam,2024,0.735571429,Asia,High Income
+BGR,Bulgaria,2020,1,Europe,Upper Middle Income
+BGR,Bulgaria,2024,1,Europe,Upper Middle Income
+BFA,Burkina Faso,2020,0.416228448,Africa,Low Income
+BFA,Burkina Faso,2024,0.450285714,Africa,Low Income
+BDI,Burundi,2020,0,Africa,Low Income
+BDI,Burundi,2024,0.131142857,Africa,Low Income
+CPV,Cabo Verde,2020,0,Africa,Lower Middle Income
+CPV,Cabo Verde,2024,0.831714286,Africa,Lower Middle Income
+KHM,Cambodia,2020,0.078981681,Asia,Lower Middle Income
+KHM,Cambodia,2024,0.365285714,Asia,Lower Middle Income
+CMR,Cameroon,2020,0.489741379,Africa,Lower Middle Income
+CMR,Cameroon,2024,0.803428571,Africa,Lower Middle Income
+CAN,Canada,2020,1,North America,High Income
+CAN,Canada,2024,0.896428571,North America,High Income
+CAF,Central African Republic,2020,0,Africa,Low Income
+CAF,Central African Republic,2024,0.184285714,Africa,Low Income
+TCD,Chad,2020,0.762300647,Africa,Low Income
+TCD,Chad,2024,0.760571429,Africa,Low Income
+CHL,Chile,2020,0.859237608,Other,Not Classified
+CHL,Chile,2024,0.717428571,Other,Not Classified
+CHN,China,2020,1,Asia,Upper Middle Income
+CHN,China,2024,1,Asia,Upper Middle Income
+COL,Colombia,2020,0.431179957,South America,Upper Middle Income
+COL,Colombia,2024,0.674285714,South America,Upper Middle Income
+COM,Comoros,2020,0,Africa,Lower Middle Income
+COM,Comoros,2024,0.814,Africa,Lower Middle Income
+COD,"Congo, Dem. Rep.",2020,0.489741379,Africa,Low Income
+COD,"Congo, Dem. Rep.",2024,0.742857143,Africa,Low Income
+COG,"Congo, Rep.",2020,0.616069504,Africa,Lower Middle Income
+COG,"Congo, Rep.",2024,0.709571429,Africa,Lower Middle Income
+CRI,Costa Rica,2020,0.844501616,North America,Upper Middle Income
+CRI,Costa Rica,2024,0.875857143,North America,Upper Middle Income
+CIV,Cote d'Ivoire,2020,0.810769127,Africa,Lower Middle Income
+CIV,Cote d'Ivoire,2024,0.946285714,Africa,Lower Middle Income
+HRV,Croatia,2020,1,Europe,High Income
+HRV,Croatia,2024,1,Europe,High Income
+CUB,Cuba,2020,1,North America,Upper Middle Income
+CUB,Cuba,2024,1,North America,Upper Middle Income
+CYP,Cyprus,2020,1,Europe,High Income
+CYP,Cyprus,2024,1,Europe,High Income
+CZE,Czechia,2020,0.932750539,Europe,High Income
+CZE,Czechia,2024,1,Europe,High Income
+DNK,Denmark,2020,1,Europe,High Income
+DNK,Denmark,2024,1,Europe,High Income
+DJI,Djibouti,2020,0,Africa,Lower Middle Income
+DJI,Djibouti,2024,0.553714286,Africa,Lower Middle Income
+DMA,Dominica,2020,0.078981681,Other,Not Classified
+DMA,Dominica,2024,0.209428571,Other,Not Classified
+DOM,Dominican Republic,2020,0.794690194,North America,Upper Middle Income
+DOM,Dominican Republic,2024,0.925714286,North America,Upper Middle Income
+ECU,Ecuador,2020,0.428116918,South America,Upper Middle Income
+ECU,Ecuador,2024,0.925714286,South America,Upper Middle Income
+EGY,"Egypt, Arab Rep.",2020,1,Africa,Lower Middle Income
+EGY,"Egypt, Arab Rep.",2024,1,Africa,Lower Middle Income
+SLV,El Salvador,2020,0.348978987,North America,Lower Middle Income
+SLV,El Salvador,2024,0.476857143,North America,Lower Middle Income
+GNQ,Equatorial Guinea,2020,0.134998653,Other,Not Classified
+GNQ,Equatorial Guinea,2024,0.498571429,Other,Not Classified
+ERI,Eritrea,2020,0,Africa,Low Income
+ERI,Eritrea,2024,0,Africa,Low Income
+EST,Estonia,2020,1,Europe,High Income
+EST,Estonia,2024,1,Europe,High Income
+SWZ,Eswatini,2020,0.033624731,Africa,Lower Middle Income
+SWZ,Eswatini,2024,0.830428571,Africa,Lower Middle Income
+ETH,Ethiopia,2020,0.219744073,Africa,Low Income
+ETH,Ethiopia,2024,0.889857143,Africa,Low Income
+FJI,Fiji,2020,0.078981681,Oceania,Upper Middle Income
+FJI,Fiji,2024,0.421142857,Oceania,Upper Middle Income
+FIN,Finland,2020,1,Europe,High Income
+FIN,Finland,2024,1,Europe,High Income
+FRA,France,2020,1,Europe,High Income
+FRA,France,2024,1,Europe,High Income
+GAB,Gabon,2020,0.269997306,Africa,Upper Middle Income
+GAB,Gabon,2024,1,Africa,Upper Middle Income
+GMB,"Gambia, The",2020,0.844501616,Africa,Low Income
+GMB,"Gambia, The",2024,0.686428571,Africa,Low Income
+GEO,Georgia,2020,0.932750539,Asia,Upper Middle Income
+GEO,Georgia,2024,1,Asia,Upper Middle Income
+DEU,Germany,2020,1,Europe,High Income
+DEU,Germany,2024,1,Europe,High Income
+GHA,Ghana,2020,1,Africa,Lower Middle Income
+GHA,Ghana,2024,1,Africa,Lower Middle Income
+GRC,Greece,2020,1,Europe,High Income
+GRC,Greece,2024,1,Europe,High Income
+GRD,Grenada,2020,0.499741379,North America,Upper Middle Income
+GRD,Grenada,2024,0.552285714,North America,Upper Middle Income
+GTM,Guatemala,2020,0.078981681,North America,Upper Middle Income
+GTM,Guatemala,2024,0.155714286,North America,Upper Middle Income
+GIN,Guinea,2020,0.416228448,Africa,Low Income
+GIN,Guinea,2024,0.647571429,Africa,Low Income
+GNB,Guinea-Bissau,2020,0,Africa,Low Income
+GNB,Guinea-Bissau,2024,0,Africa,Low Income
+GUY,Guyana,2020,0.363510237,South America,Upper Middle Income
+GUY,Guyana,2024,0.809428571,South America,Upper Middle Income
+HTI,Haiti,2020,0.078981681,North America,Low Income
+HTI,Haiti,2024,0.263714286,North America,Low Income
+VAT,Holy See (Vatican City State),2020,0,Other,Not Classified
+VAT,Holy See (Vatican City State),2024,0.132714286,Other,Not Classified
+HND,Honduras,2020,0.078981681,North America,Lower Middle Income
+HND,Honduras,2024,0.758,North America,Lower Middle Income
+HUN,Hungary,2020,1,Europe,High Income
+HUN,Hungary,2024,1,Europe,High Income
+ISL,Iceland,2020,1,Europe,High Income
+ISL,Iceland,2024,1,Europe,High Income
+IND,India,2020,1,Asia,Lower Middle Income
+IND,India,2024,1,Asia,Lower Middle Income
+IDN,Indonesia,2020,1,Asia,Upper Middle Income
+IDN,Indonesia,2024,1,Asia,Upper Middle Income
+IRN,"Iran, Islamic Rep.",2020,0.709502963,Middle East,Upper Middle Income
+IRN,"Iran, Islamic Rep.",2024,0.791714286,Middle East,Upper Middle Income
+IRQ,Iraq,2020,0,Middle East,Upper Middle Income
+IRQ,Iraq,2024,0.358285714,Middle East,Upper Middle Income
+IRL,Ireland,2020,1,Europe,High Income
+IRL,Ireland,2024,1,Europe,High Income
+ISR,Israel,2020,1,Middle East,High Income
+ISR,Israel,2024,1,Middle East,High Income
+ITA,Italy,2020,1,Europe,High Income
+ITA,Italy,2024,1,Europe,High Income
+JAM,Jamaica,2020,0.348978987,North America,Upper Middle Income
+JAM,Jamaica,2024,0.660857143,North America,Upper Middle Income
+JPN,Japan,2020,1,Asia,High Income
+JPN,Japan,2024,1,Asia,High Income
+JOR,Jordan,2020,1,Middle East,Upper Middle Income
+JOR,Jordan,2024,1,Middle East,Upper Middle Income
+KAZ,Kazakhstan,2020,1,Asia,Upper Middle Income
+KAZ,Kazakhstan,2024,1,Asia,Upper Middle Income
+KEN,Kenya,2020,1,Africa,Lower Middle Income
+KEN,Kenya,2024,0.954571429,Africa,Lower Middle Income
+KIR,Kiribati,2020,0,Oceania,Lower Middle Income
+KIR,Kiribati,2024,0.766428571,Oceania,Lower Middle Income
+PRK,"Korea, Dem. People's Rep.",2020,0,Asia,Low Income
+PRK,"Korea, Dem. People's Rep.",2024,0,Asia,Low Income
+KOR,"Korea, Rep.",2020,1,Asia,High Income
+KOR,"Korea, Rep.",2024,1,Asia,High Income
+KWT,Kuwait,2020,0.850549569,Middle East,High Income
+KWT,Kuwait,2024,0.707571429,Middle East,High Income
+KGZ,Kyrgyz Republic,2020,0.63919181,Asia,Lower Middle Income
+KGZ,Kyrgyz Republic,2024,0.689857143,Asia,Lower Middle Income
+LAO,Lao PDR,2020,0.492303341,Asia,Lower Middle Income
+LAO,Lao PDR,2024,0.476,Asia,Lower Middle Income
+LVA,Latvia,2020,1,Europe,High Income
+LVA,Latvia,2024,1,Europe,High Income
+LBN,Lebanon,2020,0.416228448,Other,Not Classified
+LBN,Lebanon,2024,0.552285714,Other,Not Classified
+LSO,Lesotho,2020,0.722809806,Africa,Lower Middle Income
+LSO,Lesotho,2024,0.267571429,Africa,Lower Middle Income
+LBR,Liberia,2020,0.213980334,Africa,Low Income
+LBR,Liberia,2024,0.283714286,Africa,Low Income
+LBY,Libya,2020,0.344722522,Africa,Upper Middle Income
+LBY,Libya,2024,0.693285714,Africa,Upper Middle Income
+LIE,Liechtenstein,2020,0.416228448,Other,Not Classified
+LIE,Liechtenstein,2024,0.950142857,Other,Not Classified
+LTU,Lithuania,2020,1,Europe,High Income
+LTU,Lithuania,2024,0.791714286,Europe,High Income
+LUX,Luxembourg,2020,1,Europe,High Income
+LUX,Luxembourg,2024,1,Europe,High Income
+MDG,Madagascar,2020,0.348978987,Africa,Low Income
+MDG,Madagascar,2024,0.474857143,Africa,Low Income
+MWI,Malawi,2020,0.571726832,Africa,Low Income
+MWI,Malawi,2024,0.826,Africa,Low Income
+MYS,Malaysia,2020,1,Asia,Upper Middle Income
+MYS,Malaysia,2024,1,Asia,Upper Middle Income
+MDV,Maldives,2020,0,Asia,Upper Middle Income
+MDV,Maldives,2024,0.342142857,Asia,Upper Middle Income
+MLI,Mali,2020,0.348978987,Africa,Low Income
+MLI,Mali,2024,0.440571429,Africa,Low Income
+MLT,Malta,2020,1,Europe,High Income
+MLT,Malta,2024,1,Europe,High Income
+MHL,Marshall Islands,2020,0,Oceania,Upper Middle Income
+MHL,Marshall Islands,2024,0.053714286,Oceania,Upper Middle Income
+MRT,Mauritania,2020,0.416228448,Africa,Lower Middle Income
+MRT,Mauritania,2024,0.796142857,Africa,Lower Middle Income
+MUS,Mauritius,2020,0.932750539,Africa,Upper Middle Income
+MUS,Mauritius,2024,1,Africa,Upper Middle Income
+MEX,Mexico,2020,0.794690194,North America,Upper Middle Income
+MEX,Mexico,2024,0.848285714,North America,Upper Middle Income
+FSM,"Micronesia, Fed. Sts.",2020,0,Oceania,Lower Middle Income
+FSM,"Micronesia, Fed. Sts.",2024,0,Oceania,Lower Middle Income
+MDA,Moldova,2020,0.932750539,Europe,Upper Middle Income
+MDA,Moldova,2024,1,Europe,Upper Middle Income
+MCO,Monaco,2020,1,Other,Not Classified
+MCO,Monaco,2024,0.868285714,Other,Not Classified
+MNG,Mongolia,2020,0.301945043,Asia,Upper Middle Income
+MNG,Mongolia,2024,0.922571429,Asia,Upper Middle Income
+MNE,Montenegro,2020,0.653927802,Europe,Upper Middle Income
+MNE,Montenegro,2024,0.900285714,Europe,Upper Middle Income
+MAR,Morocco,2020,1,Africa,Lower Middle Income
+MAR,Morocco,2024,1,Africa,Lower Middle Income
+MOZ,Mozambique,2020,0.146231142,Africa,Low Income
+MOZ,Mozambique,2024,0.726285714,Africa,Low Income
+MMR,Myanmar,2020,0.078981681,Asia,Lower Middle Income
+MMR,Myanmar,2024,0.560285714,Asia,Lower Middle Income
+NAM,Namibia,2020,0.112606412,Africa,Upper Middle Income
+NAM,Namibia,2024,0.234714286,Africa,Upper Middle Income
+NRU,Nauru,2020,0.067249461,Other,Not Classified
+NRU,Nauru,2024,0.184857143,Other,Not Classified
+NPL,Nepal,2020,1,Asia,Lower Middle Income
+NPL,Nepal,2024,0.925714286,Asia,Lower Middle Income
+NLD,Netherlands,2020,1,Europe,High Income
+NLD,Netherlands,2024,1,Europe,High Income
+NZL,New Zealand,2020,0.929618804,Oceania,High Income
+NZL,New Zealand,2024,0.950142857,Oceania,High Income
+NIC,Nicaragua,2020,0.348978987,North America,Lower Middle Income
+NIC,Nicaragua,2024,0.575571429,North America,Lower Middle Income
+NER,Niger,2020,0.542556573,Africa,Low Income
+NER,Niger,2024,0.780571429,Africa,Low Income
+NGA,Nigeria,2020,1,Africa,Lower Middle Income
+NGA,Nigeria,2024,0.954571429,Africa,Lower Middle Income
+MKD,North Macedonia,2020,1,Europe,Upper Middle Income
+MKD,North Macedonia,2024,0.925714286,Europe,Upper Middle Income
+NOR,Norway,2020,1,Europe,High Income
+NOR,Norway,2024,1,Europe,High Income
+OMN,Oman,2020,1,Middle East,High Income
+OMN,Oman,2024,0.961285714,Middle East,High Income
+PAK,Pakistan,2020,0.627301994,Asia,Lower Middle Income
+PAK,Pakistan,2024,1,Asia,Lower Middle Income
+PAN,Panama,2020,0.348978987,Other,Not Classified
+PAN,Panama,2024,0.735142857,Other,Not Classified
+PNG,Papua New Guinea,2020,0.067249461,Oceania,Lower Middle Income
+PNG,Papua New Guinea,2024,0.663428571,Oceania,Lower Middle Income
+PRY,Paraguay,2020,0.865001347,South America,Upper Middle Income
+PRY,Paraguay,2024,0.793,South America,Upper Middle Income
+PER,Peru,2020,1,South America,Upper Middle Income
+PER,Peru,2024,1,South America,Upper Middle Income
+PHL,Philippines,2020,1,Asia,Lower Middle Income
+PHL,Philippines,2024,1,Asia,Lower Middle Income
+POL,Poland,2020,1,Europe,High Income
+POL,Poland,2024,1,Europe,High Income
+PRT,Portugal,2020,1,Europe,High Income
+PRT,Portugal,2024,1,Europe,High Income
+QAT,Qatar,2020,1,Middle East,High Income
+QAT,Qatar,2024,1,Middle East,High Income
+ROU,Romania,2020,1,Europe,High Income
+ROU,Romania,2024,1,Europe,High Income
+RUS,Russian Federation,2020,1,Europe,Upper Middle Income
+RUS,Russian Federation,2024,1,Europe,Upper Middle Income
+RWA,Rwanda,2020,1,Africa,Low Income
+RWA,Rwanda,2024,1,Africa,Low Income
+WSM,Samoa,2020,0.241738955,Oceania,Lower Middle Income
+WSM,Samoa,2024,0.286857143,Oceania,Lower Middle Income
+SMR,San Marino,2020,0.348978987,Other,Not Classified
+SMR,San Marino,2024,0.633285714,Other,Not Classified
+STP,Sao Tome and Principe,2020,0.269997306,Other,Not Classified
+STP,Sao Tome and Principe,2024,0.423857143,Other,Not Classified
+SAU,Saudi Arabia,2020,1,Middle East,High Income
+SAU,Saudi Arabia,2024,1,Middle East,High Income
+SEN,Senegal,2020,0.348978987,Africa,Lower Middle Income
+SEN,Senegal,2024,0.665428571,Africa,Lower Middle Income
+SRB,Serbia,2020,1,Europe,Upper Middle Income
+SRB,Serbia,2024,1,Europe,Upper Middle Income
+SYC,Seychelles,2020,0.255080819,Other,Not Classified
+SYC,Seychelles,2024,0.830428571,Other,Not Classified
+SLE,Sierra Leone,2020,0.180404095,Africa,Low Income
+SLE,Sierra Leone,2024,0.744428571,Africa,Low Income
+SGP,Singapore,2020,1,Asia,High Income
+SGP,Singapore,2024,1,Asia,High Income
+SVK,Slovak Republic,2020,1,Europe,High Income
+SVK,Slovak Republic,2024,1,Europe,High Income
+SVN,Slovenia,2020,1,Europe,High Income
+SVN,Slovenia,2024,1,Europe,High Income
+SLB,Solomon Islands,2020,0,Oceania,Lower Middle Income
+SLB,Solomon Islands,2024,0.053714286,Oceania,Lower Middle Income
+SOM,Somalia,2020,0,Africa,Low Income
+SOM,Somalia,2024,0.489857143,Africa,Low Income
+ZAF,South Africa,2020,0.859237608,Africa,Upper Middle Income
+ZAF,South Africa,2024,1,Africa,Upper Middle Income
+SSD,South Sudan,2020,0,Africa,Low Income
+SSD,South Sudan,2024,0.373428571,Africa,Low Income
+ESP,Spain,2020,1,Europe,High Income
+ESP,Spain,2024,1,Europe,High Income
+LKA,Sri Lanka,2020,0.59244208,Asia,Upper Middle Income
+LKA,Sri Lanka,2024,0.925714286,Asia,Upper Middle Income
+KNA,St. Kitts and Nevis,2020,0.078981681,Other,Not Classified
+KNA,St. Kitts and Nevis,2024,0.552285714,Other,Not Classified
+LCA,St. Lucia,2020,0.382603718,North America,Upper Middle Income
+LCA,St. Lucia,2024,0.549142857,North America,Upper Middle Income
+VCT,St. Vincent and the Grenadines,2020,0.222747845,Other,Not Classified
+VCT,St. Vincent and the Grenadines,2024,0.342714286,Other,Not Classified
+SDN,Sudan,2020,0.369478718,Africa,Low Income
+SDN,Sudan,2024,0.582142857,Africa,Low Income
+SUR,Suriname,2020,0.316635237,South America,Upper Middle Income
+SUR,Suriname,2024,0.548142857,South America,Upper Middle Income
+SWE,Sweden,2020,1,Europe,High Income
+SWE,Sweden,2024,1,Europe,High Income
+CHE,Switzerland,2020,0.49397764,Europe,High Income
+CHE,Switzerland,2024,1,Europe,High Income
+SYR,Syrian Arab Republic,2020,0.363430765,Middle East,Low Income
+SYR,Syrian Arab Republic,2024,0.584714286,Middle East,Low Income
+TJK,Tajikistan,2020,0.348978987,Asia,Low Income
+TJK,Tajikistan,2024,0.367428571,Asia,Low Income
+TZA,Tanzania,2020,0.865001347,Africa,Lower Middle Income
+TZA,Tanzania,2024,1,Africa,Lower Middle Income
+THA,Thailand,2020,0.91779903,Asia,Upper Middle Income
+THA,Thailand,2024,1,Asia,Upper Middle Income
+TLS,Timor-Leste,2020,0,Asia,Lower Middle Income
+TLS,Timor-Leste,2024,0.143428571,Asia,Lower Middle Income
+TGO,Togo,2020,0.925274784,Africa,Low Income
+TGO,Togo,2024,1,Africa,Low Income
+TON,Tonga,2020,0,Oceania,Upper Middle Income
+TON,Tonga,2024,0.128,Oceania,Upper Middle Income
+TTO,Trinidad and Tobago,2020,0.269997306,Other,Not Classified
+TTO,Trinidad and Tobago,2024,0.235285714,Other,Not Classified
+TUN,Tunisia,2020,1,Africa,Lower Middle Income
+TUN,Tunisia,2024,0.922571429,Africa,Lower Middle Income
+TUR,Turkiye,2020,1,Middle East,Upper Middle Income
+TUR,Turkiye,2024,1,Middle East,Upper Middle Income
+TKM,Turkmenistan,2020,0.348978987,Other,Not Classified
+TKM,Turkmenistan,2024,0.367428571,Other,Not Classified
+TUV,Tuvalu,2020,0,Oceania,Upper Middle Income
+TUV,Tuvalu,2024,0.104714286,Oceania,Upper Middle Income
+UGA,Uganda,2020,0.777036638,Africa,Low Income
+UGA,Uganda,2024,0.660857143,Africa,Low Income
+UKR,Ukraine,2020,1,Europe,Lower Middle Income
+UKR,Ukraine,2024,0.945714286,Europe,Lower Middle Income
+ARE,United Arab Emirates,2020,1,Middle East,High Income
+ARE,United Arab Emirates,2024,1,Middle East,High Income
+GBR,United Kingdom,2020,1,Europe,High Income
+GBR,United Kingdom,2024,1,Europe,High Income
+USA,United States,2020,1,North America,High Income
+USA,United States,2024,1,North America,High Income
+URY,Uruguay,2020,0.855001347,South America,High Income
+URY,Uruguay,2024,0.961285714,South America,High Income
+UZB,Uzbekistan,2020,0.932750539,Asia,Lower Middle Income
+UZB,Uzbekistan,2024,0.961285714,Asia,Lower Middle Income
+VUT,Vanuatu,2020,0.269997306,Oceania,Lower Middle Income
+VUT,Vanuatu,2024,0.63,Oceania,Lower Middle Income
+VEN,"Venezuela, RB",2020,0.213980334,Other,Not Classified
+VEN,"Venezuela, RB",2024,0.529428571,Other,Not Classified
+VNM,Viet Nam,2020,1,Asia,Lower Middle Income
+VNM,Viet Nam,2024,1,Asia,Lower Middle Income
+PSE,West Bank and Gaza,2020,0.284291487,Middle East,Lower Middle Income
+PSE,West Bank and Gaza,2024,0.456428571,Middle East,Lower Middle Income
+YEM,"Yemen, Rep.",2020,0,Middle East,Low Income
+YEM,"Yemen, Rep.",2024,0.234714286,Middle East,Low Income
+ZMB,Zambia,2020,1,Africa,Lower Middle Income
+ZMB,Zambia,2024,1,Africa,Lower Middle Income
+ZWE,Zimbabwe,2020,0.698054957,Africa,Lower Middle Income
+ZWE,Zimbabwe,2024,0.735142857,Africa,Lower Middle Income

@@ -1,0 +1,195 @@
+country_code,country_name,score_2020,score_2024,score_change,percent_change,region,income_level
+AFG,Afghanistan,0,0.104714286,0.104714286,inf,Asia,Low Income
+ALB,Albania,0.932750539,1,0.067249461,7.21,Europe,Upper Middle Income
+DZA,Algeria,0.621538254,0.922571429,0.301033174,48.43,Africa,Upper Middle Income
+AND,Andorra,0.348978987,0.815142857,0.46616387,133.58,Other,Not Classified
+AGO,Angola,0.347746498,0.702,0.354253502,101.87,Africa,Lower Middle Income
+ATG,Antigua and Barbuda,0.348978987,0.367428571,0.018449584,5.29,Other,Not Classified
+ARG,Argentina,0.439789871,0.794,0.354210129,80.54,South America,Upper Middle Income
+ARM,Armenia,0.52336611,0.737428571,0.214062462,40.9,Asia,Upper Middle Income
+AUS,Australia,1,1,0,0,Oceania,High Income
+AUT,Austria,1,0.851,-0.149,-14.9,Europe,High Income
+AZE,Azerbaijan,1,1,0,0,Asia,Upper Middle Income
+BHS,"Bahamas, The",0.504477371,0.474857143,-0.029620228,-5.87,North America,High Income
+BHR,Bahrain,1,1,0,0,Middle East,High Income
+BGD,Bangladesh,0.524692888,0.758714286,0.234021398,44.6,Asia,Lower Middle Income
+BRB,Barbados,0.554288793,0.657714286,0.103425493,18.66,North America,High Income
+BLR,Belarus,0.727440733,0.868857143,0.14141641,19.44,Europe,Upper Middle Income
+BEL,Belgium,1,1,0,0,Europe,High Income
+BLZ,Belize,0.078981681,0.583428571,0.50444689,638.69,North America,Upper Middle Income
+BEN,Benin,0.761068157,1,0.238931843,31.39,Africa,Lower Middle Income
+BTN,Bhutan,0.348978987,0.450285714,0.101306727,29.03,Asia,Lower Middle Income
+BOL,Bolivia,0.284291487,0.478142857,0.19385137,68.19,South America,Lower Middle Income
+BIH,Bosnia and Herzegovina,0.348978987,0.552285714,0.203306727,58.26,Europe,Upper Middle Income
+BWA,Botswana,0.777036638,0.954571429,0.177534791,22.85,Africa,Upper Middle Income
+BRA,Brazil,1,1,0,0,South America,Upper Middle Income
+BRN,Brunei Darussalam,0.633496767,0.735571429,0.102074661,16.11,Asia,High Income
+BGR,Bulgaria,1,1,0,0,Europe,Upper Middle Income
+BFA,Burkina Faso,0.416228448,0.450285714,0.034057266,8.18,Africa,Low Income
+BDI,Burundi,0,0.131142857,0.131142857,inf,Africa,Low Income
+CPV,Cabo Verde,0,0.831714286,0.831714286,inf,Africa,Lower Middle Income
+KHM,Cambodia,0.078981681,0.365285714,0.286304033,362.49,Asia,Lower Middle Income
+CMR,Cameroon,0.489741379,0.803428571,0.313687192,64.05,Africa,Lower Middle Income
+CAN,Canada,1,0.896428571,-0.103571429,-10.36,North America,High Income
+CAF,Central African Republic,0,0.184285714,0.184285714,inf,Africa,Low Income
+TCD,Chad,0.762300647,0.760571429,-0.001729218,-0.23,Africa,Low Income
+CHL,Chile,0.859237608,0.717428571,-0.141809036,-16.5,Other,Not Classified
+CHN,China,1,1,0,0,Asia,Upper Middle Income
+COL,Colombia,0.431179957,0.674285714,0.243105757,56.38,South America,Upper Middle Income
+COM,Comoros,0,0.814,0.814,inf,Africa,Lower Middle Income
+COD,"Congo, Dem. Rep.",0.489741379,0.742857143,0.253115764,51.68,Africa,Low Income
+COG,"Congo, Rep.",0.616069504,0.709571429,0.093501924,15.18,Africa,Lower Middle Income
+CRI,Costa Rica,0.844501616,0.875857143,0.031355526,3.71,North America,Upper Middle Income
+CIV,Cote d'Ivoire,0.810769127,0.946285714,0.135516587,16.71,Africa,Lower Middle Income
+HRV,Croatia,1,1,0,0,Europe,High Income
+CUB,Cuba,1,1,0,0,North America,Upper Middle Income
+CYP,Cyprus,1,1,0,0,Europe,High Income
+CZE,Czechia,0.932750539,1,0.067249461,7.21,Europe,High Income
+DNK,Denmark,1,1,0,0,Europe,High Income
+DJI,Djibouti,0,0.553714286,0.553714286,inf,Africa,Lower Middle Income
+DMA,Dominica,0.078981681,0.209428571,0.13044689,165.16,Other,Not Classified
+DOM,Dominican Republic,0.794690194,0.925714286,0.131024092,16.49,North America,Upper Middle Income
+ECU,Ecuador,0.428116918,0.925714286,0.497597368,116.23,South America,Upper Middle Income
+EGY,"Egypt, Arab Rep.",1,1,0,0,Africa,Lower Middle Income
+SLV,El Salvador,0.348978987,0.476857143,0.127878156,36.64,North America,Lower Middle Income
+GNQ,Equatorial Guinea,0.134998653,0.498571429,0.363572776,269.32,Other,Not Classified
+ERI,Eritrea,0,0,0,,Africa,Low Income
+EST,Estonia,1,1,0,0,Europe,High Income
+SWZ,Eswatini,0.033624731,0.830428571,0.796803841,2369.7,Africa,Lower Middle Income
+ETH,Ethiopia,0.219744073,0.889857143,0.67011307,304.95,Africa,Low Income
+FJI,Fiji,0.078981681,0.421142857,0.342161176,433.22,Oceania,Upper Middle Income
+FIN,Finland,1,1,0,0,Europe,High Income
+FRA,France,1,1,0,0,Europe,High Income
+GAB,Gabon,0.269997306,1,0.730002694,270.37,Africa,Upper Middle Income
+GMB,"Gambia, The",0.844501616,0.686428571,-0.158073045,-18.72,Africa,Low Income
+GEO,Georgia,0.932750539,1,0.067249461,7.21,Asia,Upper Middle Income
+DEU,Germany,1,1,0,0,Europe,High Income
+GHA,Ghana,1,1,0,0,Africa,Lower Middle Income
+GRC,Greece,1,1,0,0,Europe,High Income
+GRD,Grenada,0.499741379,0.552285714,0.052544335,10.51,North America,Upper Middle Income
+GTM,Guatemala,0.078981681,0.155714286,0.076732605,97.15,North America,Upper Middle Income
+GIN,Guinea,0.416228448,0.647571429,0.23134298,55.58,Africa,Low Income
+GNB,Guinea-Bissau,0,0,0,,Africa,Low Income
+GUY,Guyana,0.363510237,0.809428571,0.445918334,122.67,South America,Upper Middle Income
+HTI,Haiti,0.078981681,0.263714286,0.184732605,233.89,North America,Low Income
+VAT,Holy See (Vatican City State),0,0.132714286,0.132714286,inf,Other,Not Classified
+HND,Honduras,0.078981681,0.758,0.679018319,859.72,North America,Lower Middle Income
+HUN,Hungary,1,1,0,0,Europe,High Income
+ISL,Iceland,1,1,0,0,Europe,High Income
+IND,India,1,1,0,0,Asia,Lower Middle Income
+IDN,Indonesia,1,1,0,0,Asia,Upper Middle Income
+IRN,"Iran, Islamic Rep.",0.709502963,0.791714286,0.082211322,11.59,Middle East,Upper Middle Income
+IRQ,Iraq,0,0.358285714,0.358285714,inf,Middle East,Upper Middle Income
+IRL,Ireland,1,1,0,0,Europe,High Income
+ISR,Israel,1,1,0,0,Middle East,High Income
+ITA,Italy,1,1,0,0,Europe,High Income
+JAM,Jamaica,0.348978987,0.660857143,0.311878156,89.37,North America,Upper Middle Income
+JPN,Japan,1,1,0,0,Asia,High Income
+JOR,Jordan,1,1,0,0,Middle East,Upper Middle Income
+KAZ,Kazakhstan,1,1,0,0,Asia,Upper Middle Income
+KEN,Kenya,1,0.954571429,-0.045428571,-4.54,Africa,Lower Middle Income
+KIR,Kiribati,0,0.766428571,0.766428571,inf,Oceania,Lower Middle Income
+PRK,"Korea, Dem. People's Rep.",0,0,0,,Asia,Low Income
+KOR,"Korea, Rep.",1,1,0,0,Asia,High Income
+KWT,Kuwait,0.850549569,0.707571429,-0.14297814,-16.81,Middle East,High Income
+KGZ,Kyrgyz Republic,0.63919181,0.689857143,0.050665333,7.93,Asia,Lower Middle Income
+LAO,Lao PDR,0.492303341,0.476,-0.016303341,-3.31,Asia,Lower Middle Income
+LVA,Latvia,1,1,0,0,Europe,High Income
+LBN,Lebanon,0.416228448,0.552285714,0.136057266,32.69,Other,Not Classified
+LSO,Lesotho,0.722809806,0.267571429,-0.455238377,-62.98,Africa,Lower Middle Income
+LBR,Liberia,0.213980334,0.283714286,0.069733952,32.59,Africa,Low Income
+LBY,Libya,0.344722522,0.693285714,0.348563193,101.11,Africa,Upper Middle Income
+LIE,Liechtenstein,0.416228448,0.950142857,0.533914409,128.27,Other,Not Classified
+LTU,Lithuania,1,0.791714286,-0.208285714,-20.83,Europe,High Income
+LUX,Luxembourg,1,1,0,0,Europe,High Income
+MDG,Madagascar,0.348978987,0.474857143,0.125878156,36.07,Africa,Low Income
+MWI,Malawi,0.571726832,0.826,0.254273168,44.47,Africa,Low Income
+MYS,Malaysia,1,1,0,0,Asia,Upper Middle Income
+MDV,Maldives,0,0.342142857,0.342142857,inf,Asia,Upper Middle Income
+MLI,Mali,0.348978987,0.440571429,0.091592442,26.25,Africa,Low Income
+MLT,Malta,1,1,0,0,Europe,High Income
+MHL,Marshall Islands,0,0.053714286,0.053714286,inf,Oceania,Upper Middle Income
+MRT,Mauritania,0.416228448,0.796142857,0.379914409,91.28,Africa,Lower Middle Income
+MUS,Mauritius,0.932750539,1,0.067249461,7.21,Africa,Upper Middle Income
+MEX,Mexico,0.794690194,0.848285714,0.05359552,6.74,North America,Upper Middle Income
+FSM,"Micronesia, Fed. Sts.",0,0,0,,Oceania,Lower Middle Income
+MDA,Moldova,0.932750539,1,0.067249461,7.21,Europe,Upper Middle Income
+MCO,Monaco,1,0.868285714,-0.131714286,-13.17,Other,Not Classified
+MNG,Mongolia,0.301945043,0.922571429,0.620626385,205.54,Asia,Upper Middle Income
+MNE,Montenegro,0.653927802,0.900285714,0.246357913,37.67,Europe,Upper Middle Income
+MAR,Morocco,1,1,0,0,Africa,Lower Middle Income
+MOZ,Mozambique,0.146231142,0.726285714,0.580054572,396.67,Africa,Low Income
+MMR,Myanmar,0.078981681,0.560285714,0.481304033,609.39,Asia,Lower Middle Income
+NAM,Namibia,0.112606412,0.234714286,0.122107874,108.44,Africa,Upper Middle Income
+NRU,Nauru,0.067249461,0.184857143,0.117607682,174.88,Other,Not Classified
+NPL,Nepal,1,0.925714286,-0.074285714,-7.43,Asia,Lower Middle Income
+NLD,Netherlands,1,1,0,0,Europe,High Income
+NZL,New Zealand,0.929618804,0.950142857,0.020524053,2.21,Oceania,High Income
+NIC,Nicaragua,0.348978987,0.575571429,0.226592442,64.93,North America,Lower Middle Income
+NER,Niger,0.542556573,0.780571429,0.238014855,43.87,Africa,Low Income
+NGA,Nigeria,1,0.954571429,-0.045428571,-4.54,Africa,Lower Middle Income
+MKD,North Macedonia,1,0.925714286,-0.074285714,-7.43,Europe,Upper Middle Income
+NOR,Norway,1,1,0,0,Europe,High Income
+OMN,Oman,1,0.961285714,-0.038714286,-3.87,Middle East,High Income
+PAK,Pakistan,0.627301994,1,0.372698006,59.41,Asia,Lower Middle Income
+PAN,Panama,0.348978987,0.735142857,0.38616387,110.66,Other,Not Classified
+PNG,Papua New Guinea,0.067249461,0.663428571,0.59617911,886.52,Oceania,Lower Middle Income
+PRY,Paraguay,0.865001347,0.793,-0.072001347,-8.32,South America,Upper Middle Income
+PER,Peru,1,1,0,0,South America,Upper Middle Income
+PHL,Philippines,1,1,0,0,Asia,Lower Middle Income
+POL,Poland,1,1,0,0,Europe,High Income
+PRT,Portugal,1,1,0,0,Europe,High Income
+QAT,Qatar,1,1,0,0,Middle East,High Income
+ROU,Romania,1,1,0,0,Europe,High Income
+RUS,Russian Federation,1,1,0,0,Europe,Upper Middle Income
+RWA,Rwanda,1,1,0,0,Africa,Low Income
+WSM,Samoa,0.241738955,0.286857143,0.045118188,18.66,Oceania,Lower Middle Income
+SMR,San Marino,0.348978987,0.633285714,0.284306727,81.47,Other,Not Classified
+STP,Sao Tome and Principe,0.269997306,0.423857143,0.153859837,56.99,Other,Not Classified
+SAU,Saudi Arabia,1,1,0,0,Middle East,High Income
+SEN,Senegal,0.348978987,0.665428571,0.316449584,90.68,Africa,Lower Middle Income
+SRB,Serbia,1,1,0,0,Europe,Upper Middle Income
+SYC,Seychelles,0.255080819,0.830428571,0.575347752,225.56,Other,Not Classified
+SLE,Sierra Leone,0.180404095,0.744428571,0.564024477,312.65,Africa,Low Income
+SGP,Singapore,1,1,0,0,Asia,High Income
+SVK,Slovak Republic,1,1,0,0,Europe,High Income
+SVN,Slovenia,1,1,0,0,Europe,High Income
+SLB,Solomon Islands,0,0.053714286,0.053714286,inf,Oceania,Lower Middle Income
+SOM,Somalia,0,0.489857143,0.489857143,inf,Africa,Low Income
+ZAF,South Africa,0.859237608,1,0.140762392,16.38,Africa,Upper Middle Income
+SSD,South Sudan,0,0.373428571,0.373428571,inf,Africa,Low Income
+ESP,Spain,1,1,0,0,Europe,High Income
+LKA,Sri Lanka,0.59244208,0.925714286,0.333272206,56.25,Asia,Upper Middle Income
+KNA,St. Kitts and Nevis,0.078981681,0.552285714,0.473304033,599.26,Other,Not Classified
+LCA,St. Lucia,0.382603718,0.549142857,0.166539139,43.53,North America,Upper Middle Income
+VCT,St. Vincent and the Grenadines,0.222747845,0.342714286,0.119966441,53.86,Other,Not Classified
+SDN,Sudan,0.369478718,0.582142857,0.212664139,57.56,Africa,Low Income
+SUR,Suriname,0.316635237,0.548142857,0.23150762,73.11,South America,Upper Middle Income
+SWE,Sweden,1,1,0,0,Europe,High Income
+CHE,Switzerland,0.49397764,1,0.50602236,102.44,Europe,High Income
+SYR,Syrian Arab Republic,0.363430765,0.584714286,0.221283521,60.89,Middle East,Low Income
+TJK,Tajikistan,0.348978987,0.367428571,0.018449584,5.29,Asia,Low Income
+TZA,Tanzania,0.865001347,1,0.134998653,15.61,Africa,Lower Middle Income
+THA,Thailand,0.91779903,1,0.08220097,8.96,Asia,Upper Middle Income
+TLS,Timor-Leste,0,0.143428571,0.143428571,inf,Asia,Lower Middle Income
+TGO,Togo,0.925274784,1,0.074725216,8.08,Africa,Low Income
+TON,Tonga,0,0.128,0.128,inf,Oceania,Upper Middle Income
+TTO,Trinidad and Tobago,0.269997306,0.235285714,-0.034711592,-12.86,Other,Not Classified
+TUN,Tunisia,1,0.922571429,-0.077428571,-7.74,Africa,Lower Middle Income
+TUR,Turkiye,1,1,0,0,Middle East,Upper Middle Income
+TKM,Turkmenistan,0.348978987,0.367428571,0.018449584,5.29,Other,Not Classified
+TUV,Tuvalu,0,0.104714286,0.104714286,inf,Oceania,Upper Middle Income
+UGA,Uganda,0.777036638,0.660857143,-0.116179495,-14.95,Africa,Low Income
+UKR,Ukraine,1,0.945714286,-0.054285714,-5.43,Europe,Lower Middle Income
+ARE,United Arab Emirates,1,1,0,0,Middle East,High Income
+GBR,United Kingdom,1,1,0,0,Europe,High Income
+USA,United States,1,1,0,0,North America,High Income
+URY,Uruguay,0.855001347,0.961285714,0.106284367,12.43,South America,High Income
+UZB,Uzbekistan,0.932750539,0.961285714,0.028535175,3.06,Asia,Lower Middle Income
+VUT,Vanuatu,0.269997306,0.63,0.360002694,133.34,Oceania,Lower Middle Income
+VEN,"Venezuela, RB",0.213980334,0.529428571,0.315448237,147.42,Other,Not Classified
+VNM,Viet Nam,1,1,0,0,Asia,Lower Middle Income
+PSE,West Bank and Gaza,0.284291487,0.456428571,0.172137084,60.55,Middle East,Lower Middle Income
+YEM,"Yemen, Rep.",0,0.234714286,0.234714286,inf,Middle East,Low Income
+ZMB,Zambia,1,1,0,0,Africa,Lower Middle Income
+ZWE,Zimbabwe,0.698054957,0.735142857,0.0370879,5.31,Africa,Lower Middle Income
